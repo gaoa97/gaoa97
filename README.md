@@ -73,7 +73,7 @@ Each rung solves the next problem up. Prices are as published on [thetechguy.ser
 | A new website | Who we trust to build it. | [/websites](https://www.thetechguy.services/websites) |
 | Business plans | Compare the three tiers side by side. | [/business](https://www.thetechguy.services/business) |
 
-*Prices verified against the live site 2026-11-20.*
+*Prices verified against the live site 2026-12-11.*
 
 ### The Tech Group · Managed Intelligence
 
@@ -85,6 +85,7 @@ Advisory and AI operating systems for businesses, scoped per engagement. [Start 
 
 | Date | Where | What |
 |---|---|---|
+| 2026-12-10 | The Tech Guy | A new business line, 07 5238 0777, is the number to call. WhatsApp stays the quickest way to message. |
 | 2026-11-09 | The Tech Guy | `/services`, `/online-support`, `/email-and-microsoft-365` and `/websites` launched. Online support now covers all of Australia. A fixed booking path for every option. Licence Care published. |
 | 2026-10-20 | The Tech Guy | `/security` leads with help. Incident response moves to the hourly rate, told or quoted before work starts. |
 | 2026-10-18 | The Tech Guy | Calmer journey: one help dialog, one hero, each option shown once. The weekend surcharge sits on the visit card as a clear extra. |
@@ -132,7 +133,7 @@ The method behind it is **Polycentric Intelligence**: specialised AI nodes with 
 | | The Tech Guy | The Tech Group | Gabriel |
 |---|---|---|---|
 | **Web** | [thetechguy.services](https://www.thetechguy.services) | [thetechgroup.au](https://www.thetechgroup.au) |  |
-| **Message / call** | [WhatsApp](https://wa.me/61447268201?text=I%20need%20help%20with%20) · [0447 268 201](tel:+61447268201) |  |  |
+| **Message / call** | [WhatsApp](https://wa.me/61447268201?text=I%20need%20help%20with%20) · [07 5238 0777](tel:+61752380777) |  |  |
 | **Reviews** | [Google](https://www.google.com/maps?cid=13929376013262284480) · [Localsearch](https://www.localsearch.com.au/profile/the-tech-guy/cmb7abqz4000x09iegok3fx9w) |  |  |
 | **Social** | [Facebook](https://www.facebook.com/TheTechGuy.services/) · [LinkedIn](https://au.linkedin.com/company/thetechguyservices) | [LinkedIn](https://au.linkedin.com/company/thetechgroup) · [Instagram](https://www.instagram.com/thetechgroup.au/) · [X](https://x.com/_thetechgroup_) | [LinkedIn](https://au.linkedin.com/in/gaoa97) |
 | **Careers** |  | [Join as a technology facilitator](https://www.thetechgroup.au/join) |  |
